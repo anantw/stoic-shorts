@@ -36,8 +36,8 @@ Useful options:
 | `-j 4` | parallel renders (default: CPU count) |
 | `--force` | re-render even if up to date |
 
-Each video takes about 75 s per CPU core, so 300 videos take about 6 hours on one core,
-or about 45 minutes on GitHub Actions with 4 machines.
+Each video takes about 75 s per CPU core: 300 videos are about 1.5 hours on an 8-core Mac,
+or about 25 minutes on GitHub Actions with 4 machines (measured: 10 videos in 3 minutes per machine).
 
 ## Automated in GitHub Actions
 
@@ -51,7 +51,7 @@ so each run only renders what is new.
 - **Download**: the run's page → Artifacts → `stoic-shorts-videos` (kept 14 days).
 - **Daily drip**: uncomment the `schedule` block for a set number of new videos every morning.
 
-Private repos on the free plan get 2,000 Actions minutes a month; all 294 cards use roughly 700.
+Private repos on the free plan get 2,000 Actions minutes a month; all 294 cards use roughly 100.
 
 ## Content
 
