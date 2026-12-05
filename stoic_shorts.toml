@@ -1,0 +1,56 @@
+# stoic-shorts settings. Edit and re-run; changed settings re-render affected videos.
+
+[brand]
+name = "BEVIRTUS"                    # end-card wordmark; set end_card = false to drop it
+tagline = "one Stoic practice a day"
+end_card = true
+# BeVirtus palette (themes_stoic.json "paper": fg / bg / accent)
+navy = "#1E1B3A"
+cream = "#F4F1EC"
+accent = "#C2552D"
+
+[video]
+fps = 30
+min_seconds = 10.0
+max_seconds = 15.0
+crf = 18
+loudness_lufs = -14.0               # Instagram / YouTube / TikTok all normalise near -14
+
+[content]
+quotes = "quotes/quotes.csv"
+field = "widget_excerpt"            # which card text becomes the on-screen quote
+uk_eu_safe_only = true              # skip cards whose translation is still in copyright in the UK/EU
+
+# Which scenes may illustrate each theme. A card picks among the scenes for all its
+# themes (first theme weighted most), stable per card id, so re-runs give the same film.
+[themes]
+fear = ["moth"]
+adversity = ["waves"]
+time = ["hourglass"]
+anger = ["moonpond"]
+habit = ["sprout"]
+others = ["candles"]
+duty = ["sunrise"]
+control = ["sail"]
+simplicity = ["moonpond", "sunrise"]
+default = ["sunrise", "moth", "waves"]
+
+[captions]
+cta = "One Stoic practice a day, right from your home screen. BeVirtus on the App Store."
+base_tags = ["#stoicism", "#stoic", "#philosophy", "#dailywisdom"]
+
+[captions.philosopher_tags]
+"Marcus Aurelius" = ["#marcusaurelius", "#meditations"]
+"Seneca" = ["#seneca"]
+"Epictetus" = ["#epictetus"]
+
+[captions.theme_tags]
+fear = ["#anxiety", "#overthinking"]
+adversity = ["#resilience"]
+time = ["#timemanagement"]
+anger = ["#calm"]
+habit = ["#habits", "#selfimprovement"]
+others = ["#kindness"]
+duty = ["#discipline"]
+control = ["#mindset"]
+simplicity = ["#minimalism"]

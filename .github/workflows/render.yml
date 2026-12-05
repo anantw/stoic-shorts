@@ -1,0 +1,126 @@
+name: Render videos
+
+# Runs on its own when quotes or settings change (up to 40 new or changed videos per push),
+# or by hand from the Actions tab: "Run workflow", max_new 0 = render every remaining card.
+# Code changes do not trigger it: they invalidate every cached video, so re-render by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      max_new:
+        description: "How many new videos to render this run (0 = every card not yet done)"
+        default: "40"
+      theme:
+        description: "Only these themes, space-separated (blank = all)"
+        default: ""
+      ids:
+        description: "Only these card ids, space-separated (blank = all)"
+        default: ""
+      shards:
+        description: "Parallel machines (1-10)"
+        default: "4"
+      release:
+        description: "Also attach the new videos to a GitHub Release"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["quotes/**", "stoic_shorts.toml"]
+  # Uncomment for a daily drip of new videos (05:47 IST):
+  # schedule:
+  #   - cron: "17 0 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      count: ${{ steps.m.outputs.count }}
+    steps:
+      - id: m
+        run: |
+          n="${{ github.event.inputs.shards || '4' }}"
+          n=$(( n < 1 ? 1 : (n > 10 ? 10 : n) ))
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 -c "import json;print(json.dumps(list(range($n))))")" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -e .
+      # Finished videos from earlier runs, so only new or changed cards are rendered.
+      - name: Restore finished videos
+        uses: actions/cache/restore@v4
+        with:
+          path: out
+          key: videos-${{ needs.plan.outputs.count }}-${{ matrix.shard }}-${{ github.run_id }}
+          restore-keys: videos-${{ needs.plan.outputs.count }}-${{ matrix.shard }}-
+      - name: Render
+        run: |
+          N="${{ needs.plan.outputs.count }}"
+          MAX="${{ github.event.inputs.max_new || '40' }}"
+          ARGS="--shard ${{ matrix.shard }}/$N -o out --export-new new"
+          if [ "$MAX" != "0" ]; then ARGS="$ARGS --max-new $(( (MAX + N - 1) / N ))"; fi
+          if [ -n "${{ github.event.inputs.theme }}" ]; then ARGS="$ARGS --theme ${{ github.event.inputs.theme }}"; fi
+          if [ -n "${{ github.event.inputs.ids }}" ]; then ARGS="$ARGS --id ${{ github.event.inputs.ids }}"; fi
+          stoic-shorts batch $ARGS
+      - name: Save finished videos
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: out
+          key: videos-${{ needs.plan.outputs.count }}-${{ matrix.shard }}-${{ github.run_id }}
+      - name: Upload this run's new videos
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-${{ matrix.shard }}
+          path: new
+          if-no-files-found: ignore
+          retention-days: 14
+
+  collect:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge into one download
+        uses: actions/upload-artifact/merge@v4
+        with:
+          name: stoic-shorts-videos
+          pattern: new-*
+          delete-merged: true
+          retention-days: 14
+        continue-on-error: true
+      - name: Attach to a release
+        if: github.event.inputs.release == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: stoic-shorts-videos
+          path: videos
+      - if: github.event.inputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="videos-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --title "$tag" \
+            --notes "Rendered by run ${{ github.run_id }}" videos/*.mp4 videos/*.jpg videos/*.txt videos/manifest.csv

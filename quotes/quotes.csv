@@ -1,0 +1,374 @@
+id,philosopher,philosopher_short,work_code,citation,translator,reported_by,text,split,themes,uk_eu_safe,scene,enabled
+ench-1-p1,Epictetus,Epictetus,ench,1,Long 1877,,"Some things are up to us, and some are not. Spend your effort only on the first kind.",,control fear,Yes,,yes
+ench-3,Epictetus,Epictetus,ench,3,Long 1877,,"Love the clay cup, knowing it is a clay cup. Then you won't be shaken when it breaks.",,simplicity control,Yes,,yes
+ench-5,Epictetus,Epictetus,ench,5,Long 1877,,"We are disturbed not by what happens, but by the judgments we form about it.",,control anger,Yes,,yes
+ench-6,Epictetus,Epictetus,ench,6,Long 1877,,"What is truly yours? Not your horse, but how you respond to what comes at you.",,control simplicity,Yes,,yes
+ench-8,Epictetus,Epictetus,ench,8,Long 1877,,"Don't seek for events to go as you wish. Wish for them to go as they do, and life flows.",,control adversity,Yes,,yes
+ench-9,Epictetus,Epictetus,ench,9,Long 1877,,"Illness hinders the body, not your will, unless you let it. Lameness hinders the leg, not your will.",,adversity control,Yes,,yes
+ench-10,Epictetus,Epictetus,ench,10,Long 1877,,"Whatever happens, ask what strength you have to meet it: self-control, endurance, patience.",,adversity habit,Yes,,yes
+ench-11,Epictetus,Epictetus,ench,11,Long 1877,,Never say ‘I have lost it.’ Say ‘I have given it back.’,,simplicity,Yes,,yes
+ench-14,Epictetus,Epictetus,ench,14,Long 1877,,Whoever wants to be free must neither wish for nor avoid anything that depends on other people.,,control others,Yes,,yes
+ench-15,Epictetus,Epictetus,ench,15,Long 1877,,"Live like a guest at a banquet: take your portion politely, and let what passes pass.",,simplicity control,Yes,,yes
+ench-16,Epictetus,Epictetus,ench,16,Long 1877,,"Comfort someone grieving, even sigh with them, but don't be swept into groaning inside.",,others control,Yes,,yes
+ench-17,Epictetus,Epictetus,ench,17,Long 1877,,You are an actor in a play. Your job is to play the part you are given well; choosing it is not up to you.,,duty control,Yes,,yes
+ench-19,Epictetus,Epictetus,ench,19,Long 1877,,You can be invincible if you refuse every contest whose outcome isn't up to you.,,control others,Yes,,yes
+ench-20,Epictetus,Epictetus,ench,20,Long 1877,,"It isn't the person who insults you who hurts you, but your judgment that you've been insulted.",,anger control,Yes,,yes
+ench-26,Epictetus,Epictetus,ench,26,Long 1877,,"When a neighbor’s cup breaks, we say ‘these things happen.’ Think the same when it’s yours.",,others adversity,Yes,,yes
+ench-28,Epictetus,Epictetus,ench,28,Long 1877,,You'd be furious if a stranger took control of your body. Why hand your mind to anyone who insults you?,,anger control,Yes,,yes
+ench-42,Epictetus,Epictetus,ench,42,Long 1877,,"When someone wrongs you, remind yourself: ‘It seemed right to him.’ Then you can stay gentle.",,anger others,Yes,,yes
+ench-43,Epictetus,Epictetus,ench,43,Long 1877,,Every situation has two handles. Pick it up by the one you can carry.,,anger others,Yes,,yes
+ench-48,Epictetus,Epictetus,ench,48,Long 1877,,"A sign of progress: you criticize no one, praise no one, blame no one, and boast of nothing.",,control habit,Yes,,yes
+med-2-p1,Marcus Aurelius,Marcus Aurelius,med,2.1,Long 1862,,"Tell yourself each morning: I will meet difficult people. They are my kin, and I cannot be angry with them.",,anger others,Yes,,yes
+med-4-p18,Marcus Aurelius,Marcus Aurelius,med,4.17,Long 1862,,"Don't act as if you will live ten thousand years. While you live, while you can, be good.",,time duty,Yes,,yes
+med-4-p8,Marcus Aurelius,Marcus Aurelius,med,4.7,Long 1862,,"Remove the opinion ‘I have been harmed,’ and the harm itself disappears.",,control anger,Yes,,yes
+med-4-p51,Marcus Aurelius,Marcus Aurelius,med,4.49,Long 1862,,Be like the headland the waves keep breaking against: it stands firm and calms the water around it.,,adversity control,Yes,,yes
+med-5-p1,Marcus Aurelius,Marcus Aurelius,med,5.1,Long 1862,,"When you don't want to get up, remember: you're rising to do a human being's work.",,duty habit,Yes,,yes
+med-5-p16,Marcus Aurelius,Marcus Aurelius,med,5.16,Long 1862,,Your mind takes on the color of its habitual thoughts.,,habit simplicity,Yes,,yes
+med-5-p25,Marcus Aurelius,Marcus Aurelius,med,5.25,Long 1862,,Has someone wronged me? Let them look to it. I now do what my own nature asks of me.,,control others anger,Yes,,yes
+med-6-p2,Marcus Aurelius,Marcus Aurelius,med,6.2,Long 1862,,"It makes no difference whether you're cold or warm, drowsy or rested, praised or blamed, if you are doing your duty.",,duty control,Yes,,yes
+med-6-p6,Marcus Aurelius,Marcus Aurelius,med,6.6,Long 1862,,The best revenge is to not become like the one who wronged you.,,anger others,Yes,,yes
+med-6-p53,Marcus Aurelius,Marcus Aurelius,med,6.54,Long 1862,,What is not good for the swarm is not good for the bee.,,others duty,Yes,,yes
+med-7-p55,Marcus Aurelius,Marcus Aurelius,med,7.59,Long 1862,,"Look within. Within is the fountain of good, and it will keep bubbling up if you keep digging.",,habit control,Yes,,yes
+med-8-p49,Marcus Aurelius,Marcus Aurelius,med,8.47,Long 1862,,"If something outside pains you, it's not the thing that disturbs you but your judgment about it, and that you can change.",,control adversity,Yes,,yes
+med-9-p11,Marcus Aurelius,Marcus Aurelius,med,9.11,Long 1862,,"If you can, correct people by teaching them. If you can't, remember patience was given to you for this.",,others anger,Yes,,yes
+med-10-p18,Marcus Aurelius,Marcus Aurelius,med,10.16,Long 1862,,Stop talking about the kind of person a good person ought to be. Be one.,,duty habit,Yes,,yes
+med-12-p24,Marcus Aurelius,Marcus Aurelius,med,12.22,Long 1862,,"Everything is opinion, and opinion is in your power. Drop it, and you'll find calm, like a sailor past the headland.",,control fear,Yes,,yes
+ira-1-1,Seneca,Seneca,ira,1.1,Stewart 1889-1900,,"The wise have called anger a short madness: deaf to reason, set off by trifles, blind to what is true and just.",,anger control,Yes,,yes
+ira-1-8,Seneca,Seneca,ira,1.8,Stewart 1889-1900,,"Meet anger at the frontier. Once it is inside the gates, it will not let you set limits on its victory.",,anger habit,Yes,,yes
+ira-2-28,Seneca,Seneca,ira,2.28,Stewart 1889-1900,,"When someone offends you, quietly say: ‘I have done this very thing myself.’",,anger others,Yes,,yes
+ira-2-29,Seneca,Seneca,ira,2.29,Stewart 1889-1900,,"The greatest remedy for anger is delay. Wait, and it will end.",,anger time,Yes,,yes
+ira-3-6,Seneca,Seneca,ira,3.6,Stewart 1889-1900,,There is no greater proof of greatness of mind than that nothing can move you to anger.,,anger control,Yes,,yes
+ira-3-11,Seneca,Seneca,ira,3.11,Stewart 1889-1900,,Want to be less quick to anger? Then be less inquisitive. Not everything needs to be seen or heard.,,anger simplicity,Yes,,yes
+ira-3-12,Seneca,Seneca,ira,3.12,Stewart 1889-1900,,"Anger often comes to us, but we often go to it. Don't send for it; if it arrives, put it aside.",,anger others,Yes,,yes
+ira-3-13,Seneca,Seneca,ira,3.13,Stewart 1889-1900,,"If you can't conquer anger, don't let it conquer you. Soften your face, slow your step, lower your voice.",,anger habit,Yes,,yes
+ira-3-24,Seneca,Seneca,ira,3.24,Stewart 1889-1900,,"Many have forgiven their enemies. Shall I not forgive people for being lazy, careless or gossipy?",,anger others,Yes,,yes
+ira-3-26,Seneca,Seneca,ira,3.26,Stewart 1889-1900,,"‘I can’t endure it.’ You lie. If you can bear being angry, you can bear the injury.",,anger others,Yes,,yes
+ira-3-27,Seneca,Seneca,ira,3.27,Stewart 1889-1900,,We keep our anger longer than we feel the hurt. Better to heal an injury than to avenge it.,,anger time,Yes,,yes
+ira-3-31,Seneca,Seneca,ira,3.31,Stewart 1889-1900,,"Thank them for what you have received, and be glad there's still something left to hope for.",,anger others,Yes,,yes
+ira-3-36,Seneca,Seneca,ira,3.36,Stewart 1889-1900,,"Each night, ask: What bad habit did I overcome today? What fault did I resist? How am I better?",,anger habit,Yes,,yes
+ira-3-38,Seneca,Seneca,ira,3.38,Stewart 1889-1900,,"Spat on mid-lecture about anger, Diogenes said, ‘I am not angry, but I am not sure I ought not to be.’",,anger others,Yes,,yes
+ira-3-43,Seneca,Seneca,ira,3.43,Stewart 1889-1900,,"While we draw breath, among human beings, let us practice humanity, and be a terror to no one.",,anger time,Yes,,yes
+med-2-p3,Marcus Aurelius,Marcus Aurelius,med,2.3,Long 1862,,What the whole brings is good for each part. Meet the day cheerfully and thankfully.,,control simplicity,Yes,,yes
+med-2-p4,Marcus Aurelius,Marcus Aurelius,med,2.4,Long 1862,,Clear the clouds from your mind while you still have this day. Time that goes does not return.,,time habit,Yes,,yes
+med-2-p5,Marcus Aurelius,Marcus Aurelius,med,2.5,Long 1862,,"Do what is in your hands with simple dignity and care, and set other thoughts aside.",,duty simplicity,Yes,,yes
+med-2-p7,Marcus Aurelius,Marcus Aurelius,med,2.7,Long 1862,,"Give yourself time to learn something good, and stop being whirled around.",,habit simplicity,Yes,,yes
+med-2-p8,Marcus Aurelius,Marcus Aurelius,med,2.8,Long 1862,,Not knowing what others think rarely hurts us. Not watching our own mind does.,,control others,Yes,,yes
+med-2-p9,Marcus Aurelius,Marcus Aurelius,med,2.9,Long 1862,,No one can stop you from doing and saying what fits your nature as part of a greater whole.,,control duty,Yes,,yes
+med-2-p13,Marcus Aurelius,Marcus Aurelius,med,2.13,Long 1862,,Tend the spirit within you instead of guessing what is in your neighbors’ minds.,,control others,Yes,,yes
+med-2-p14,Marcus Aurelius,Marcus Aurelius,med,2.14,Long 1862,,All you ever have is the present moment. Spend it well.,,time simplicity,Yes,,yes
+med-2-p16,Marcus Aurelius,Marcus Aurelius,med,2.16,Long 1862,,"You harm your own peace when you resent what happens, turn on someone, or act without aim.",,anger habit,Yes,,yes
+med-3-p2,Marcus Aurelius,Marcus Aurelius,med,3.2,Long 1862,,Even the cracks in baked bread have a charm. Look closely and nature pleases.,,simplicity habit,Yes,,yes
+med-3-p5,Marcus Aurelius,Marcus Aurelius,med,3.5,Long 1862,,"Work willingly and cheerfully. Stand upright yourself, not held up by others.",,duty control,Yes,,yes
+med-3-p6,Marcus Aurelius,Marcus Aurelius,med,3.6,Long 1862,,"Don't trade your good judgment for praise, power or pleasure.",,duty simplicity,Yes,,yes
+med-3-p7,Marcus Aurelius,Marcus Aurelius,med,3.7,Long 1862,,Never count as a gain what costs you your promise or your self-respect.,,duty simplicity,Yes,,yes
+med-3-p8,Marcus Aurelius,Marcus Aurelius,med,3.8,Long 1862,,"A clean mind has nothing to hide, nothing put on, nothing servile.",,habit simplicity,Yes,,yes
+med-3-p9,Marcus Aurelius,Marcus Aurelius,med,3.9,Long 1862,,Respect the part of you that forms opinions. It promises freedom from hasty judgment.,,control others,Yes,,yes
+med-3-p10,Marcus Aurelius,Marcus Aurelius,med,3.10,Long 1862,,Hold to a few things. You live only in the present moment.,,simplicity time,Yes,,yes
+med-3-p12,Marcus Aurelius,Marcus Aurelius,med,3.12,Long 1862,,"Work calmly at what is in front of you, honestly and undistracted. No one can stop you.",,duty fear,Yes,,yes
+med-3-p13,Marcus Aurelius,Marcus Aurelius,med,3.13,Long 1862,,Keep your principles as ready as a doctor keeps instruments.,,habit duty,Yes,,yes
+med-3-p14,Marcus Aurelius,Marcus Aurelius,med,3.14,Long 1862,,Stop wandering. Come to your own aid while you can.,,time habit,Yes,,yes
+med-4-p3,Marcus Aurelius,Marcus Aurelius,med,4.3,Long 1862,,You can retire into yourself whenever you choose. Nowhere is calmer.,,simplicity control,Yes,,yes
+med-4-p12,Marcus Aurelius,Marcus Aurelius,med,4.11,Long 1862,,Don't see things as the person who wronged you does. See them as they are.,,anger control,Yes,,yes
+med-4-p14,Marcus Aurelius,Marcus Aurelius,med,4.13,Long 1862,,"You have reason. Use it, and what else do you need?",,habit simplicity,Yes,,yes
+med-4-p19,Marcus Aurelius,Marcus Aurelius,med,4.18,Long 1862,,Spare yourself trouble: stop watching others and make your own conduct fair.,,others control,Yes,,yes
+med-4-p25,Marcus Aurelius,Marcus Aurelius,med,4.23,Long 1862,,Nothing is too early or too late if it comes in its season.,,control time,Yes,,yes
+med-4-p28,Marcus Aurelius,Marcus Aurelius,med,4.26,Long 1862,,"Do not disturb yourself. Be simple, and use the present well.",,simplicity anger time,Yes,,yes
+med-4-p33,Marcus Aurelius,Marcus Aurelius,med,4.31,Long 1862,,"Love the craft you have learned, however humble, and be content with it.",,simplicity duty,Yes,,yes
+med-4-p38,Marcus Aurelius,Marcus Aurelius,med,4.36,Long 1862,,"Everything changes, and everything that exists is the seed of what comes next.",,time adversity,Yes,,yes
+med-4-p45,Marcus Aurelius,Marcus Aurelius,med,4.43,Long 1862,,Time is a river. Each thing is carried away and replaced by the next.,,time control,Yes,,yes
+med-4-p54,Marcus Aurelius,Marcus Aurelius,med,4.51,Long 1862,,"Take the short way, the natural one. Say and do things simply and sensibly.",,simplicity habit,Yes,,yes
+med-5-p2,Marcus Aurelius,Marcus Aurelius,med,5.2,Long 1862,,How easy it is to push away a troubling thought and be calm again.,,control simplicity,Yes,,yes
+med-5-p3,Marcus Aurelius,Marcus Aurelius,med,5.3,Long 1862,,"If it is good to do or say, don't be put off by what others will say.",,others duty,Yes,,yes
+med-5-p5,Marcus Aurelius,Marcus Aurelius,med,5.5,Long 1862,,"You may lack some gifts, but sincerity, kindness and hard work are all within reach.",,duty habit,Yes,,yes
+med-5-p6,Marcus Aurelius,Marcus Aurelius,med,5.6,Long 1862,,Do good like a vine bearing grapes: then move on without asking for credit.,,others duty,Yes,,yes
+med-5-p9,Marcus Aurelius,Marcus Aurelius,med,5.9,Long 1862,,"If you slip, return. Be content if most of what you do is good.",,habit adversity,Yes,,yes
+med-5-p18,Marcus Aurelius,Marcus Aurelius,med,5.18,Long 1862,,Nothing happens to you that you aren't built to bear.,,adversity fear,Yes,,yes
+med-5-p20,Marcus Aurelius,Marcus Aurelius,med,5.20,Long 1862,,The mind turns every obstacle into help. What blocks the road becomes the road.,,adversity others,Yes,,yes
+med-5-p27,Marcus Aurelius,Marcus Aurelius,med,5.27,Long 1862,,Be content with what you have been given and follow your own reason.,,simplicity control,Yes,,yes
+med-5-p36,Marcus Aurelius,Marcus Aurelius,med,5.34,Long 1862,,"Think and act rightly, and your life can flow smoothly. Let desire rest in being just.",,control duty,Yes,,yes
+med-5-p37,Marcus Aurelius,Marcus Aurelius,med,5.35,Long 1862,,"If it isn't my fault and nobody is harmed, why be troubled?",,fear control,Yes,,yes
+med-6-p7,Marcus Aurelius,Marcus Aurelius,med,6.7,Long 1862,,Take pleasure in one thing: moving from one helpful act to the next.,,duty simplicity,Yes,,yes
+med-6-p11,Marcus Aurelius,Marcus Aurelius,med,6.11,Long 1862,,"When life knocks you off balance, return to yourself quickly and often.",,control habit,Yes,,yes
+med-6-p19,Marcus Aurelius,Marcus Aurelius,med,6.19,Long 1862,,"Hard for you doesn't mean impossible. If people can do it, so can you.",,habit adversity,Yes,,yes
+med-6-p21,Marcus Aurelius,Marcus Aurelius,med,6.21,Long 1862,,"If you can show me I am wrong, I will gladly change. Truth has never harmed anyone.",,others habit,Yes,,yes
+med-6-p22,Marcus Aurelius,Marcus Aurelius,med,6.22,Long 1862,,I do my duty. Other things do not trouble me.,,duty control,Yes,,yes
+med-6-p27,Marcus Aurelius,Marcus Aurelius,med,6.27,Long 1862,,"People act on what they think is good for them. Teach them, without anger.",,anger others,Yes,,yes
+med-6-p39,Marcus Aurelius,Marcus Aurelius,med,6.39,Long 1862,,"Adapt to what you have been given, and truly love the people around you.",,others control,Yes,,yes
+med-6-p47,Marcus Aurelius,Marcus Aurelius,med,6.48,Long 1862,,"For a lift, think of the good qualities of the people around you.",,others simplicity,Yes,,yes
+med-6-p48,Marcus Aurelius,Marcus Aurelius,med,6.49,Long 1862,,"Be content with the time you have, as you are with the body you have.",,time simplicity,Yes,,yes
+med-6-p52,Marcus Aurelius,Marcus Aurelius,med,6.53,Long 1862,,"Listen closely to what people say, and try to enter their mind.",,others habit,Yes,,yes
+med-6-p56,Marcus Aurelius,Marcus Aurelius,med,6.57,Long 1862,,Honey tastes bitter to the ill. Why be angry at people whose view is clouded?,,anger others,Yes,,yes
+med-7-p2,Marcus Aurelius,Marcus Aurelius,med,7.2,Long 1862,,You can fan your best thoughts back into flame. Look at things again as you once did.,,control habit,Yes,,yes
+med-7-p7,Marcus Aurelius,Marcus Aurelius,med,7.7,Long 1862,,"Don't be embarrassed to be helped. If you can't climb the wall alone, take a hand.",,duty others,Yes,,yes
+med-7-p8,Marcus Aurelius,Marcus Aurelius,med,7.8,Long 1862,,Don't let the future worry you. You will meet it with the same good sense you have today.,,fear time,Yes,,yes
+med-7-p22,Marcus Aurelius,Marcus Aurelius,med,7.22,Long 1862,,"Love those who wrong you: they are kin, they act from ignorance, and your mind is no worse for it.",,others anger,Yes,,yes
+med-7-p27,Marcus Aurelius,Marcus Aurelius,med,7.27,Long 1862,,"Count what you have, not what you lack. Enjoy it without clinging.",,simplicity control,Yes,,yes
+med-7-p28,Marcus Aurelius,Marcus Aurelius,med,7.28,Long 1862,,"Retire into yourself. The mind is content when it does what is just, and so finds calm.",,duty control,Yes,,yes
+med-7-p49,Marcus Aurelius,Marcus Aurelius,med,7.54,Long 1862,,"Anywhere, any time, you can accept this moment, treat people fairly, and check your thoughts.",,control duty,Yes,,yes
+med-7-p64,Marcus Aurelius,Marcus Aurelius,med,7.68,Long 1862,,You can keep a calm mind even when everyone objects. Whatever shows up is material to work with.,,adversity control,Yes,,yes
+med-7-p70,Marcus Aurelius,Marcus Aurelius,med,7.74,Long 1862,,No one tires of what helps them. So never tire of helping others.,,others duty,Yes,,yes
+med-8-p8,Marcus Aurelius,Marcus Aurelius,med,8.8,Long 1862,,No time to read? You still have time to check your pride and stay patient with difficult people.,,others habit,Yes,,yes
+med-8-p12,Marcus Aurelius,Marcus Aurelius,med,8.12,Long 1862,,"On a slow morning, remember: you were made to be useful. That is the more rewarding thing.",,duty habit,Yes,,yes
+med-8-p23,Marcus Aurelius,Marcus Aurelius,med,8.22,Long 1862,,"Attend to what is in front of you: a thought, an act or a word.",,habit simplicity,Yes,,yes
+med-8-p38,Marcus Aurelius,Marcus Aurelius,med,8.36,Long 1862,,Don't carry your whole life at once. Ask: what in this moment is unbearable?,,fear time,Yes,,yes
+med-8-p52,Marcus Aurelius,Marcus Aurelius,med,8.50,Long 1862,,Bitter cucumber? Throw it away. Briars in the road? Step around them. No need to ask why.,,adversity simplicity,Yes,,yes
+med-8-p53,Marcus Aurelius,Marcus Aurelius,med,8.51,Long 1862,,"Not sluggish, not scattered, not overbusy. Aim for steady.",,habit simplicity,Yes,,yes
+med-8-p34,Marcus Aurelius,Marcus Aurelius,med,8.32,Long 1862,,"If one path is blocked, turn to what is still allowed. Another chance to act well opens.",,adversity control,Yes,,yes
+med-8-p16,Marcus Aurelius,Marcus Aurelius,med,8.16,Long 1862,,Changing your mind when corrected is still free. It's your own judgment.,,habit others,Yes,,yes
+med-9-p6,Marcus Aurelius,Marcus Aurelius,med,9.6,Long 1862,,"Clear judgment, helpful action, contentment with what comes: that is enough.",,duty simplicity,Yes,,yes
+med-9-p7,Marcus Aurelius,Marcus Aurelius,med,9.7,Long 1862,,"Quiet the imagined stories, rein in wants, keep your mind your own.",,control fear,Yes,,yes
+med-9-p20,Marcus Aurelius,Marcus Aurelius,med,9.20,Long 1862,,Leave another's wrongdoing where it is.,,control others,Yes,,yes
+med-9-p22,Marcus Aurelius,Marcus Aurelius,med,9.22,Long 1862,,Check your own mind first. Then remember your neighbor's mind is much like yours.,,others anger,Yes,,yes
+med-9-p27,Marcus Aurelius,Marcus Aurelius,med,9.27,Long 1862,,"When someone speaks ill of you, look beneath it. Don't fret about their opinion. Stay kind.",,others anger,Yes,,yes
+med-9-p32,Marcus Aurelius,Marcus Aurelius,med,9.31,Long 1862,,Stay unshaken by outside events. Be just in what you do. That's your nature.,,control duty,Yes,,yes
+med-9-p16,Marcus Aurelius,Marcus Aurelius,med,9.16,Long 1862,,What happens to you isn't your good or ill. What you do is.,,control duty,Yes,,yes
+med-9-p18,Marcus Aurelius,Marcus Aurelius,med,9.18,Long 1862,,Look at the minds of those you fear judging you. Their own judgment is shaky.,,fear others,Yes,,yes
+med-10-p5,Marcus Aurelius,Marcus Aurelius,med,10.4,Long 1862,,"If someone is mistaken, teach them kindly. If you can't, go easy on yourself too.",,others anger,Yes,,yes
+med-10-p13,Marcus Aurelius,Marcus Aurelius,med,10.12,Long 1862,,"Don't worry. Ask what should be done. See clearly and go ahead, or pause and ask advice.",,fear duty,Yes,,yes
+med-10-p16,Marcus Aurelius,Marcus Aurelius,med,10.14,Long 1862,,"Say to nature: give what you will, take what you will, and say it gladly.",,control simplicity,Yes,,yes
+med-10-p19,Marcus Aurelius,Marcus Aurelius,med,10.17,Long 1862,,"Zoom out to all of time and space. Your worries are fig seeds, and the moment is a turn of a drill.",,time fear,Yes,,yes
+med-10-p22,Marcus Aurelius,Marcus Aurelius,med,10.20,Long 1862,,"What comes to you, comes at the right time for your good.",,adversity time,Yes,,yes
+med-10-p33,Marcus Aurelius,Marcus Aurelius,med,10.30,Long 1862,,Offended by someone? Ask how you err in the same way. Your anger will fade.,,anger others,Yes,,yes
+med-10-p35,Marcus Aurelius,Marcus Aurelius,med,10.32,Long 1862,,Let no one truly say you aren't good and simple. That is in your power.,,simplicity control,Yes,,yes
+med-10-p39,Marcus Aurelius,Marcus Aurelius,med,10.35,Long 1862,,"A healthy mind is ready for whatever happens, not only the pleasant things.",,adversity control,Yes,,yes
+med-10-p41,Marcus Aurelius,Marcus Aurelius,med,10.37,Long 1862,,Ask what someone is aiming at when they act. Start by examining yourself.,,others anger,Yes,,yes
+med-11-p2,Marcus Aurelius,Marcus Aurelius,med,11.2,Long 1862,,Break things into parts and they lose their hold. Only goodness is worth keeping whole.,,simplicity control,Yes,,yes
+med-11-p4,Marcus Aurelius,Marcus Aurelius,med,11.4,Long 1862,,Did something for the common good? That is its own reward. Keep doing it.,,duty others,Yes,,yes
+med-11-p5,Marcus Aurelius,Marcus Aurelius,med,11.5,Long 1862,,Your art is to be good. It takes sound principles to do it well.,,habit duty,Yes,,yes
+med-11-p14,Marcus Aurelius,Marcus Aurelius,med,11.9,Long 1862,,Stay steady in your course and gentle with those who hinder you. Both matter.,,others anger,Yes,,yes
+med-11-p16,Marcus Aurelius,Marcus Aurelius,med,11.11,Long 1862,,"Quiet your judgment about the things you chase or dread, and they quiet down.",,control simplicity,Yes,,yes
+med-11-p18,Marcus Aurelius,Marcus Aurelius,med,11.13,Long 1862,,Let others think as they wish. I'll make sure I do nothing to deserve their scorn and stay kind.,,others control,Yes,,yes
+med-11-p21,Marcus Aurelius,Marcus Aurelius,med,11.16,Long 1862,,"Things don't hand us opinions. We form them, and we can wipe them out.",,control simplicity,Yes,,yes
+med-11-p22,Marcus Aurelius,Marcus Aurelius,med,11.17,Long 1862,,"Look at where a thing comes from, what it's made of, and what it becomes. Nothing is harmed.",,time adversity,Yes,,yes
+med-12-p1,Marcus Aurelius,Marcus Aurelius,med,12.1,Long 1862,,"What you seek by the long road is available now: let go of the past, trust the future, do right today.",,time duty,Yes,,yes
+med-12-p8,Marcus Aurelius,Marcus Aurelius,med,12.6,Long 1862,,Practice even what you think you can't do. The left hand holds the reins well through practice.,,habit adversity,Yes,,yes
+med-12-p11,Marcus Aurelius,Marcus Aurelius,med,12.9,Long 1862,,"Keep your principles like your hands: always there, ready to use. Not like a sword you can drop.",,habit adversity,Yes,,yes
+med-12-p19,Marcus Aurelius,Marcus Aurelius,med,12.17,Long 1862,,"If it isn't right, don't do it. If it isn't true, don't say it.",,duty simplicity,Yes,,yes
+med-12-p21,Marcus Aurelius,Marcus Aurelius,med,12.19,Long 1862,,You have something in you better than whatever pulls your strings. Ask what's in your mind now.,,control fear,Yes,,yes
+med-12-p22,Marcus Aurelius,Marcus Aurelius,med,12.20,Long 1862,,"Do nothing carelessly or without purpose, and aim your actions at the common good.",,duty habit,Yes,,yes
+med-12-p27,Marcus Aurelius,Marcus Aurelius,med,12.25,Long 1862,,Drop the opinion and you are saved. What stops you?,,control fear,Yes,,yes
+med-12-p28,Marcus Aurelius,Marcus Aurelius,med,12.26,Long 1862,,"When troubled, remember: it has happened before, we are all kin, and you live only in this moment.",,fear time,Yes,,yes
+ep-1-3,Seneca,Seneca,ep,1.3,Gummere 1917-25,,"Nothing is truly ours except time, and it can never be repaid.",,time duty,No,,yes
+ep-2-2,Seneca,Seneca,ep,2.2,Gummere 1917-25,,Everywhere means nowhere. Stay with a few good things and let them take root.,,habit simplicity,No,,yes
+ep-3-3,Seneca,Seneca,ep,3.3,Gummere 1917-25,,"Treat a friend as loyal, and you help make them loyal.",,others fear,No,,yes
+ep-5-9,Seneca,Seneca,ep,5.9,Gummere 1917-25,,Memory replays our fears and foresight rehearses them. The present moment is usually fine.,,fear time,No,,yes
+ep-5-5,Seneca,Seneca,ep,5.5,Gummere 1917-25,,"A good life calls for plain living, not penance. Simple and tidy can go together.",,simplicity habit,No,,yes
+ep-6-4,Seneca,Seneca,ep,6.4,Gummere 1917-25,,No good thing is pleasant to own without friends to share it.,,others duty,No,,yes
+ep-7-8,Seneca,Seneca,ep,7.8,Gummere 1917-25,,"Spend time with people who make you better, and help those you can. We learn while we teach.",,others habit,No,,yes
+ep-9-6,Seneca,Seneca,ep,9.6,Gummere 1917-25,,"If you want to be loved, love. It is the quickest way to make a friend.",,others duty,No,,yes
+ep-11-10,Seneca,Seneca,ep,11.10,Gummere 1917-25,,Choose someone you admire and measure your day against them. You can't straighten without a ruler.,,habit duty,No,,yes
+ep-13-4,Seneca,Seneca,ep,13.4,Gummere 1917-25,,We suffer more in imagination than in reality. Don't be unhappy before the trouble comes.,,fear time,No,,yes
+ep-13-8,Seneca,Seneca,ep,13.8,Gummere 1917-25,,"Before you retreat from a fear, check it. It may just be dust raised by cattle.",,fear control,No,,yes
+ep-15-10,Seneca,Seneca,ep,15.10,Gummere 1917-25,,Count how far you've come. You have outdone your former self.,,control others,No,,yes
+ep-16-8,Seneca,Seneca,ep,16.8,Gummere 1917-25,,Nature's needs are small. The demands of opinion have no limit.,,simplicity control,No,,yes
+ep-18-4,Seneca,Seneca,ep,18.4,Gummere 1917-25,,"Join in, but without excess. Neither stand out nor get swept up.",,simplicity control,No,,yes
+ep-20-3,Seneca,Seneca,ep,20.3,Gummere 1917-25,,"Choose one standard to live by, and keep it the same at home and in public.",,habit duty,No,,yes
+ep-20-6,Seneca,Seneca,ep,20.6,Gummere 1917-25,,"Decide what you want once, then keep going. Don't let each day's mood redirect you.",,habit control,No,,yes
+ep-23-3,Seneca,Seneca,ep,23.3,Gummere 1917-25,,"Learn how to feel joy, from within. Other cheer only smooths the brow.",,control simplicity,No,,yes
+ep-23-8,Seneca,Seneca,ep,23.8,Gummere 1917-25,,Don't just float with the current. Decide what you want and stay with it.,,control habit,No,,yes
+ep-24-13,Seneca,Seneca,ep,24.13,Gummere 1917-25,,Fear often wears a mask. Look at things as they really are.,,fear control,No,,yes
+ep-25-5,Seneca,Seneca,ep,25.5,Gummere 1917-25,,Act as you would if someone were watching. Being alone invites us to slip.,,duty habit,No,,yes
+ep-27-4,Seneca,Seneca,ep,27.4,Gummere 1917-25,,Some work can't be delegated: becoming who you want to be is yours to do.,,duty habit,No,,yes
+ep-28-1,Seneca,Seneca,ep,28.1,Gummere 1917-25,,"You need a change of mind, not of scenery. Your troubles travel with you.",,control adversity,No,,yes
+ep-33-9,Seneca,Seneca,ep,33.9,Gummere 1917-25,,Don't only repeat what you've read. Make it yours and try it out.,,duty habit,No,,yes
+ep-38-2,Seneca,Seneca,ep,38.2,Gummere 1917-25,,"A few words, truly taken in, can grow like seed. Small things take root.",,habit others,No,,yes
+ep-39-4,Seneca,Seneca,ep,39.4,Gummere 1917-25,,Too rich a soil flattens the grain. Enough is better than too much.,,simplicity control,No,,yes
+ep-40-1,Seneca,Seneca,ep,40.1,Gummere 1917-25,,A letter from a friend puts you in their company at once.,,others duty,No,,yes
+ep-41-7,Seneca,Seneca,ep,41.7,Gummere 1917-25,,"Take pride only in what is truly yours: your character, not your belongings.",,control simplicity,No,,yes
+ep-42-8,Seneca,Seneca,ep,42.8,Gummere 1917-25,,Ask what a goal really costs. Some things that cost nothing take your freedom.,,simplicity control,No,,yes
+ep-44-5,Seneca,Seneca,ep,44.5,Gummere 1917-25,,Nobility is of the soul. Your background doesn't decide who you are.,,control others,No,,yes
+ep-45-13,Seneca,Seneca,ep,45.13,Gummere 1917-25,,Don't just prepare to live. Life passes by the people who keep postponing.,,time habit,No,,yes
+ep-49-2,Seneca,Seneca,ep,49.2,Gummere 1917-25,,Time flies faster than it feels. Notice this day while you are in it.,,time habit,No,,yes
+ep-50-6,Seneca,Seneca,ep,50.6,Gummere 1917-25,,"Nothing resists careful, persistent attention. Even habits can be reshaped.",,habit control,No,,yes
+ep-52-8,Seneca,Seneca,ep,52.8,Gummere 1917-25,,Choose guides you admire more for what they do than for what they say.,,others duty,No,,yes
+ep-55-8,Seneca,Seneca,ep,55.8,Gummere 1917-25,,"Peace comes from your mind, not your surroundings.",,control simplicity,No,,yes
+ep-56-5,Seneca,Seneca,ep,56.5,Gummere 1917-25,,Outside may be noisy as long as there's no uproar within.,,control habit,No,,yes
+ep-62-1,Seneca,Seneca,ep,62.1,Gummere 1917-25,,"Lend yourself to your tasks, don't surrender yourself to them.",,time control,No,,yes
+ep-34-4,Seneca,Seneca,ep,34.4,Gummere 1917-25,,Let your words and your actions match. That is what a steady character is.,,duty habit,No,,yes
+ep-63-8,Seneca,Seneca,ep,63.8,Gummere 1917-25,,Enjoy your friends fully. We never know how much time we will have with them.,,others time,No,,yes
+ep-69-1,Seneca,Seneca,ep,69.1,Gummere 1917-25,,An unsteady mind goes with a body that never stops moving. Be still first.,,habit simplicity,No,,yes
+ep-71-3,Seneca,Seneca,ep,71.3,Gummere 1917-25,,"If you don't know which harbor you're heading for, no wind is the right wind.",,duty habit,No,,yes
+ep-71-24,Seneca,Seneca,ep,71.24,Gummere 1917-25,,"It matters not only what you see, but the eyes you see it with.",,control others,No,,yes
+ep-73-9,Seneca,Seneca,ep,73.9,Gummere 1917-25,,Admit your debts of kindness honestly. Sometimes saying thank you is itself repayment.,,others duty,No,,yes
+ep-73-3,Seneca,Seneca,ep,73.3,Gummere 1917-25,,"Ambition never looks back. It counts who is ahead, never how far you've come.",,others simplicity,No,,yes
+ep-75-4,Seneca,Seneca,ep,75.4,Gummere 1917-25,,"Say what you feel, and feel what you say. Let your words match your life.",,duty others,No,,yes
+ep-75-5,Seneca,Seneca,ep,75.5,Gummere 1917-25,,"Aim your words to help, not to please. Let them show the facts, not yourself.",,others duty,No,,yes
+ep-76-32,Seneca,Seneca,ep,76.32,Gummere 1917-25,,"We judge people by their trappings. Look instead at their character: is it borrowed, or their own?",,others simplicity,No,,yes
+ep-81-28,Seneca,Seneca,ep,81.28,Gummere 1917-25,,We prize a thing while we seek it and forget it once we have it. Count what you already have.,,simplicity others,No,,yes
+ep-83-2,Seneca,Seneca,ep,83.2,Gummere 1917-25,,"Review each day. We drift because we only look ahead, never back.",,habit time,No,,yes
+ep-84-2,Seneca,Seneca,ep,84.2,Gummere 1917-25,,Alternate taking in and making. What you read becomes yours when you write it.,,habit duty,No,,yes
+ep-88-10,Seneca,Seneca,ep,88.10,Gummere 1917-25,,"Teach me not to measure my land, but to measure what is enough.",,simplicity habit,No,,yes
+ep-88-9,Seneca,Seneca,ep,88.9,Gummere 1917-25,,"Bring your soul into harmony with itself, so your purposes don't go out of tune.",,control adversity,No,,yes
+ep-89-23,Seneca,Seneca,ep,89.23,Gummere 1917-25,,"Study not to know more, but to make what you know better. Put it into practice.",,habit duty,No,,yes
+ep-93-7,Seneca,Seneca,ep,93.7,Gummere 1917-25,,"A life of small compass can be complete. Stop drifting, and live the days you have.",,time control,No,,yes
+ep-98-1,Seneca,Seneca,ep,98.1,Gummere 1917-25,,"Joy that comes from within is sound. Enjoy outside things that depend on you, not you on them.",,control simplicity,No,,yes
+ep-104-8,Seneca,Seneca,ep,104.8,Gummere 1917-25,,You can't escape your troubles by changing place. You bring yourself along.,,control habit,No,,yes
+ep-106-1,Seneca,Seneca,ep,106.1,Gummere 1917-25,,Nobody is at the mercy of their affairs. We tangle ourselves in busyness and call it happiness.,,time control,No,,yes
+ep-107-9,Seneca,Seneca,ep,107.9,Gummere 1917-25,,"What you cannot change, bear without complaint. Whatever happens was bound to.",,control adversity,No,,yes
+ep-107-4,Seneca,Seneca,ep,107.4,Gummere 1917-25,,"People who prepare for hard things meet them bravely. Think ahead, and little will shake you.",,fear habit,No,,yes
+ep-110-5,Seneca,Seneca,ep,110.5,Gummere 1917-25,,Many fears are empty. We pass them on without ever looking closely at them.,,fear control,No,,yes
+ep-110-18,Seneca,Seneca,ep,110.18,Gummere 1917-25,,"Learn to be content with little. Happiness shouldn't depend on silver, or on anything else.",,simplicity control,No,,yes
+ep-115-1,Seneca,Seneca,ep,115.1,Gummere 1917-25,,"Look for what to say, not just how to say it. Feel it so it becomes your own.",,duty simplicity,No,,yes
+ep-117-32,Seneca,Seneca,ep,117.32,Gummere 1917-25,,Our time isn't so generous that we can waste it. Spend it on what matters.,,time duty,No,,yes
+ep-118-6,Seneca,Seneca,ep,118.6,Gummere 1917-25,,"What we want looks lofty from afar. Once reached, it is only a rung on a ladder.",,simplicity habit,No,,yes
+ep-119-7,Seneca,Seneca,ep,119.7,Gummere 1917-25,,Enough is never too little. Not-enough is never too much.,,simplicity habit,No,,yes
+ep-120-19,Seneca,Seneca,ep,120.19,Gummere 1917-25,,Consistency is what lasts. Be the same person in every setting.,,habit duty,No,,yes
+ep-122-1,Seneca,Seneca,ep,122.1,Gummere 1917-25,,"Meet the dawn. We do more, and are better for it, when we rise with the day.",,time habit,No,,yes
+ep-123-1,Seneca,Seneca,ep,123.1,Gummere 1917-25,,Nothing is heavy if you take it lightly. Don't add anger to your troubles.,,anger adversity,No,,yes
+ep-123-5,Seneca,Seneca,ep,123.5,Gummere 1917-25,,The best test of patience is the unplanned moment. Stay calm when it surprises you.,,anger habit,No,,yes
+ep-103-5,Seneca,Seneca,ep,103.5,Gummere 1917-25,,"Let wisdom remove your own faults, not help you criticize others’ faults.",,others habit,No,,yes
+ep-109-6,Seneca,Seneca,ep,109.6,Gummere 1917-25,,Even a good runner is helped by someone cheering them on.,,others duty,No,,yes
+ep-64-7,Seneca,Seneca,ep,64.7,Gummere 1917-25,,"Be grateful for what you inherit from others, then add something to it.",,duty time,No,,yes
+ep-113-28,Seneca,Seneca,ep,113.28,Gummere 1917-25,,Don't rely on Fortune's weapons. Fight with your own.,,control habit,No,,yes
+ep-94-43,Seneca,Seneca,ep,94.43,Gummere 1917-25,,‘Nothing in excess.’ ‘Expect to be treated as you have treated others.’,,simplicity others,No,,yes
+ep-72-8,Seneca,Seneca,ep,72.8,Gummere 1917-25,,"We gulp what we're given without enjoying it, then snatch for the next thing. Enjoy it first.",,simplicity habit,No,,yes
+ep-87-5,Seneca,Seneca,ep,87.5,Gummere 1917-25,,It takes courage to live plainly. Don't let what others think shape how you live.,,simplicity fear,No,,yes
+ench-4,Epictetus,Epictetus,ench,4,Long 1877,,"Before you start, picture what it will really be like. Then name your deeper aim: to stay yourself.",,fear habit,Yes,,yes
+ench-18,Epictetus,Epictetus,ench,18,Long 1877,,"No omen is about you. Whatever happens, you can choose to gain something from it.",,control adversity,Yes,,yes
+ench-23,Epictetus,Epictetus,ench,23,Long 1877,,"Be satisfied with being who you aim to be. If you want to seem it to anyone, start with yourself.",,others simplicity,Yes,,yes
+ench-30,Epictetus,Epictetus,ench,30,Long 1877,,"Don't ask what they are doing. Ask what your part is, and do it well.",,duty others,Yes,,yes
+ench-33-p1,Epictetus,Epictetus,ench,33,Long 1877,,"Choose the kind of person you want to be, and be it alone and in company.",,habit duty,Yes,,yes
+ench-33-p2,Epictetus,Epictetus,ench,33,Long 1877,,"Say only what is needed, in few words. Skip the chatter, and steer talk somewhere worthwhile.",,habit others,Yes,,yes
+ench-33-p13,Epictetus,Epictetus,ench,33,Long 1877,,"It's pleasant for you to tell your stories, less so for others to hear. Listen a little more.",,others habit,Yes,,yes
+ench-35,Epictetus,Epictetus,ench,35,Long 1877,,"If it's right, do it openly. Why fear those who judge it wrongly?",,fear duty,Yes,,yes
+ench-36,Epictetus,Epictetus,ench,36,Long 1877,,"At the table, think of the host and company, not only your plate.",,others simplicity,Yes,,yes
+ench-37,Epictetus,Epictetus,ench,37,Long 1877,,Don't take on a part beyond your strength. You'll fail at it and neglect the one you could do well.,,duty simplicity,Yes,,yes
+ench-38,Epictetus,Epictetus,ench,38,Long 1877,,"Watch your step, and watch your mind with the same care.",,habit control,Yes,,yes
+ench-39,Epictetus,Epictetus,ench,39,Long 1877,,"Own what you need. Past that point, wanting has no limit.",,simplicity habit,Yes,,yes
+ench-44,Epictetus,Epictetus,ench,44,Long 1877,,Having more doesn't make you more. You are not your wealth or your words.,,others simplicity,Yes,,yes
+ench-45,Epictetus,Epictetus,ench,45,Long 1877,,"Say what you see, not a verdict. Until you know the reason, you don't know if it's wrong.",,others anger,Yes,,yes
+ench-46,Epictetus,Epictetus,ench,46,Long 1877,,Don't lecture about how to live. Live it quietly.,,habit others,Yes,,yes
+ench-49,Epictetus,Epictetus,ench,49,Long 1877,,Don't just admire good advice. Use it.,,habit duty,Yes,,yes
+ench-51,Epictetus,Epictetus,ench,51,Long 1877,,How long will you wait? Start today to live as someone who is growing.,,time habit,Yes,,yes
+ench-52,Epictetus,Epictetus,ench,52,Long 1877,,Practice the principle first. Arguments about it can wait.,,habit duty,Yes,,yes
+ench-33-p11,Epictetus,Epictetus,ench,33,Long 1877,,"Before a meeting, ask: what would a wise person do here?",,fear others,Yes,,yes
+ench-47,Epictetus,Epictetus,ench,47,Long 1877,,"Keep simple habits quiet. Do it for yourself, not for show.",,simplicity habit,Yes,,yes
+disc-1-1-p2,Epictetus,Epictetus,disc,1.1,Long 1877,,The one thing fully in your power is how you use what you see and meet. The rest can be hindered.,,control adversity,Yes,,yes
+disc-1-1-p4,Epictetus,Epictetus,disc,1.1,Long 1877,,"You don't manage the winds. Use what is in your power, and let the rest be what it is.",,control fear,Yes,,yes
+disc-1-2-p8,Epictetus,Epictetus,disc,1.2,Long 1877,,Nothing worthwhile is built overnight. Train in the winter for the summer.,,habit fear,Yes,,yes
+disc-1-2-p9,Epictetus,Epictetus,disc,1.2,Long 1877,,You may never be the best. That is no reason to neglect it.,,habit simplicity,Yes,,yes
+disc-1-15-p1,Epictetus,Epictetus,disc,1.15,Long 1877,,Another person's anger is outside your craft. Your material is your own conduct.,,control anger,Yes,,yes
+disc-1-15-p3,Epictetus,Epictetus,disc,1.15,Long 1877,,"Nothing great grows suddenly, not even a fig. Give it time.",,time habit,Yes,,yes
+disc-1-16-p2,Epictetus,Epictetus,disc,1.16,Long 1877,,"Milk from grass, cheese from milk, wool from skin. Notice the everyday wonders.",,simplicity habit,Yes,,yes
+disc-1-18-p4,Epictetus,Epictetus,disc,1.18,Long 1877,,"The steady person isn't disturbed by outside things, in heat, in blame, or in a low mood.",,control adversity,Yes,,yes
+disc-1-24-p1,Epictetus,Epictetus,disc,1.24,Long 1877,,"A difficulty is a rough sparring partner. It is training, not punishment.",,adversity habit,Yes,,yes
+disc-1-25-p5,Epictetus,Epictetus,disc,1.25,Long 1877,,"We squeeze ourselves. Our opinions do it, not the situation.",,control anger,Yes,,yes
+disc-1-26-p3,Epictetus,Epictetus,disc,1.26,Long 1877,,"Know your limits today. Take on what you can manage, and do that well.",,simplicity habit,Yes,,yes
+disc-1-28-p4,Epictetus,Epictetus,disc,1.28,Long 1877,,"Everyone acts as things appear to them. Remember that, and anger softens.",,anger others,Yes,,yes
+disc-2-5-p3,Epictetus,Epictetus,disc,2.5,Long 1877,,"Nobody judges the ball. The skill is in how you throw and catch it, calmly.",,fear control,Yes,,yes
+disc-2-18-p1,Epictetus,Epictetus,disc,2.18,Long 1877,,Every habit grows by the actions that match it. Do what you want to become.,,habit time,Yes,,yes
+disc-2-18-p2,Epictetus,Epictetus,disc,2.18,Long 1877,,"Each time you give in to anger you feed the habit, like fuel on a fire.",,anger habit,Yes,,yes
+disc-2-13-p1,Epictetus,Epictetus,disc,2.13,Long 1877,,Anxiety usually means we want something that isn't ours to control.,,fear control,Yes,,yes
+disc-2-10-p2,Epictetus,Epictetus,disc,2.10,Long 1877,,"Give up the small thing, the seat or the lettuce, and gain a good heart.",,others simplicity,Yes,,yes
+disc-3-21-p1,Epictetus,Epictetus,disc,3.21,Long 1877,,Don't talk about it. Show us in how you handle the ordinary people around you.,,duty others,Yes,,yes
+disc-3-23-p1,Epictetus,Epictetus,disc,3.23,Long 1877,,"Decide who you want to be, then let that choose what you do today.",,duty habit,Yes,,yes
+disc-3-10-p1,Epictetus,Epictetus,disc,3.10,Long 1877,,"Have the right thought ready for each moment, from breakfast to bedtime.",,habit time,Yes,,yes
+disc-3-10-p2,Epictetus,Epictetus,disc,3.10,Long 1877,,"Before sleep, review your day: what slipped, what went well, what was left.",,time habit,Yes,,yes
+disc-3-3-p3,Epictetus,Epictetus,disc,3.3,Long 1877,,"Meet each sight with one question: is it in my power or not? If not, let it go.",,control habit,Yes,,yes
+disc-3-14-p2,Epictetus,Epictetus,disc,3.14,Long 1877,,"If a practice is good for you, do it quietly. It isn't for show.",,habit others,Yes,,yes
+disc-3-16-p1,Epictetus,Epictetus,disc,3.16,Long 1877,,Keep company carefully. Either you light them or they put you out.,,others habit,Yes,,yes
+disc-3-17-p2,Epictetus,Epictetus,disc,3.17,Long 1877,,"State the fact, then stop. The ‘this is terrible’ is something we add.",,control adversity,Yes,,yes
+disc-3-24-p14,Epictetus,Epictetus,disc,3.24,Long 1877,,Live well where you are. Don't picture the pleasures of somewhere else.,,control simplicity,Yes,,yes
+disc-3-9-p2,Epictetus,Epictetus,disc,3.9,Long 1877,,"Let go of a few and the hand comes out. Want less, and you'll have what you want.",,simplicity control,Yes,,yes
+disc-3-13-p1,Epictetus,Epictetus,disc,3.13,Long 1877,,"Be good company for yourself. Ask what still pains you, and how it can be healed.",,habit simplicity,Yes,,yes
+disc-4-12-p1,Epictetus,Epictetus,disc,4.12,Long 1877,,"Whatever you do today, play, sing or work, do it with attention.",,habit time,Yes,,yes
+disc-4-12-p4,Epictetus,Epictetus,disc,4.12,Long 1877,,"Don’t say ‘Tomorrow I’ll begin.’ If tomorrow is good, today is better.",,time habit,Yes,,yes
+disc-4-9-p1,Epictetus,Epictetus,disc,4.9,Long 1877,,"Not wanting what others have is a kind of wealth, and a bigger one.",,simplicity others,Yes,,yes
+disc-4-8-p1,Epictetus,Epictetus,disc,4.8,Long 1877,,Don't judge an act until you know the thinking behind it.,,others anger,Yes,,yes
+disc-4-5-p4,Epictetus,Epictetus,disc,4.5,Long 1877,,"Lions in the lecture room, foxes outside: take your best ideas out into the day.",,habit duty,Yes,,yes
+disc-4-4-p9,Epictetus,Epictetus,disc,4.4,Long 1877,,"Celebrate small improvements: today one act done well, tomorrow another.",,habit time,Yes,,yes
+disc-3-5-p3,Epictetus,Epictetus,disc,3.5,Long 1877,,Socrates's daily joy: noticing he is a little better and has blamed nobody.,,habit others,Yes,,yes
+disc-3-15-p1,Epictetus,Epictetus,disc,3.15,Long 1877,,"Before you begin, count the cost. Then start, and keep going.",,duty time,Yes,,yes
+disc-3-12-p2,Epictetus,Epictetus,disc,3.12,Long 1877,,"If you're quick to anger, practice bearing a sharp word calmly.",,anger habit,Yes,,yes
+disc-4-1-p16,Epictetus,Epictetus,disc,4.1,Long 1877,,"Our nature is to do good, cooperate and wish others well.",,others duty,Yes,,yes
+disc-2-18-p4,Epictetus,Epictetus,disc,2.18,Long 1877,,Say to a strong impression: wait a moment. Let me see what you are.,,fear habit,Yes,,yes
+disc-2-19-p7,Epictetus,Epictetus,disc,2.19,Long 1877,,The one thing fully in your power is how you use what comes. Start now.,,control time,Yes,,yes
+disc-2-14-p1,Epictetus,Epictetus,disc,2.14,Long 1877,,Learning any skill looks tedious. The result is the delight.,,habit duty,Yes,,yes
+disc-3-18,Epictetus,Epictetus,disc,3.18,Long 1877,,News is about things outside your choice. Your part: answer calmly.,,control anger,Yes,,yes
+disc-2-23-p7,Epictetus,Epictetus,disc,2.23,Long 1877,,Pleasant places along the way are inns. Don't forget where you were going.,,duty time,Yes,,yes
+brev-1,Seneca,Seneca,brev,1,Stewart 1889-1900,,"We are not given a short life; we make it short. We are not poor in days, but wasteful with them.",,time habit,Yes,,yes
+brev-2-p1,Seneca,Seneca,brev,2,Stewart 1889-1900,,"Life is long enough, if you know how to use it. Endless wanting, pointless busyness and ever-new plans use it up.",,time simplicity,Yes,,yes
+brev-2-p3,Seneca,Seneca,brev,2,Stewart 1889-1900,,"We complain when others won't give us an hour, yet we rarely give ourselves one.",,time others,Yes,,yes
+brev-3,Seneca,Seneca,brev,3,Stewart 1889-1900,,"We guard our money and land fiercely, yet hand out our time freely.",,time others,Yes,,yes
+brev-8,Seneca,Seneca,brev,8,Stewart 1889-1900,,We treat time as if it cost nothing because we can't see it. Guard it: no one can give your days back.,,time habit,Yes,,yes
+brev-9-p1,Seneca,Seneca,brev,9,Stewart 1889-1900,,Waiting is the biggest obstacle to living: it loses today while it counts on tomorrow.,,time habit,Yes,,yes
+brev-9-p3,Seneca,Seneca,brev,9,Stewart 1889-1900,,Life moves at the same pace whether we notice or not. Busy days often hide it going by.,,time simplicity,Yes,,yes
+brev-10,Seneca,Seneca,brev,10,Stewart 1889-1900,,"A calm mind can look back over its days. A hurried one lets them leak away, like water from a cracked jar.",,time habit,Yes,,yes
+brev-14,Seneca,Seneca,brev,14,Stewart 1889-1900,,"You can spend an hour with Socrates, Epicurus or Carneades. Step out of the rush and keep better company.",,time habit,Yes,,yes
+brev-15,Seneca,Seneca,brev,15,Stewart 1889-1900,,Good books give you friends who tell the truth without insult and praise without flattery.,,others time,Yes,,yes
+brev-18,Seneca,Seneca,brev,18,Stewart 1889-1900,,Take some of your time for yourself. It is better to understand your own mind than the corn-market.,,time simplicity,Yes,,yes
+brev-19,Seneca,Seneca,brev,19,Stewart 1889-1900,,"If time feels short, ask how much of it is really yours.",,time control,Yes,,yes
+tranq-2-p3,Seneca,Seneca,tranq,2,Stewart 1889-1900,,A change of scenery won't fix it: you take yourself along. The trouble is rarely the place.,,control habit,Yes,,yes
+tranq-2-p1,Seneca,Seneca,tranq,2,Stewart 1889-1900,,"Aim for a steady mind, pleased with itself. Have confidence in yourself and trust you are on the right path.",,fear control,Yes,,yes
+tranq-4,Seneca,Seneca,tranq,4,Stewart 1889-1900,,"If you can't lead from the front, serve from where you stand. A good person's help is never wasted.",,duty others,Yes,,yes
+tranq-6-p2,Seneca,Seneca,tranq,6,Stewart 1889-1900,,The one who carries should be stronger than the load. Take on what you can finish.,,control simplicity,Yes,,yes
+tranq-7,Seneca,Seneca,tranq,7,Stewart 1889-1900,,"Nothing delights the mind like faithful, pleasant friendship. Choose friends whose cheer clears your gloom.",,others habit,Yes,,yes
+tranq-9,Seneca,Seneca,tranq,9,Stewart 1889-1900,,"Measure things by their use, not their show. A few good books beat a shelf full.",,simplicity habit,Yes,,yes
+tranq-10,Seneca,Seneca,tranq,10,Stewart 1889-1900,,Make light of troubles rather than resenting them. You can soften what is harsh and widen what is narrow.,,adversity control,Yes,,yes
+tranq-12,Seneca,Seneca,tranq,12,Stewart 1889-1900,,"Give your work a purpose. Wandering through the day without a plan is restless, not productive.",,duty habit,Yes,,yes
+tranq-13,Seneca,Seneca,tranq,13,Stewart 1889-1900,,Plan with a quiet reservation: ‘unless something prevents me.’ Disappointment stings less when it is no surprise.,,control adversity,Yes,,yes
+tranq-14,Seneca,Seneca,tranq,14,Stewart 1889-1900,,"Zeno, hearing his goods were lost at sea: “Fortune bids me follow philosophy in lighter marching order.”",,adversity control,Yes,,yes
+tranq-17-p1,Seneca,Seneca,tranq,17,Stewart 1889-1900,,"Don't keep your mind strained all day. Like a field, it needs rest to stay fertile.",,habit simplicity,Yes,,yes
+tranq-17-p2,Seneca,Seneca,tranq,17,Stewart 1889-1900,,Peace of mind is fleeting unless we watch over a wavering mind with constant care.,,habit control,Yes,,yes
+prov-2-p1,Seneca,Seneca,prov,2,Stewart 1889-1900,,"It does not matter what you bear, but how you bear it.",,adversity control,Yes,,yes
+prov-4,Seneca,Seneca,prov,4,Stewart 1889-1900,,No one knows their own strength without a trial. A hard day is a chance to find yours.,,adversity fear,Yes,,yes
+prov-5-p2,Seneca,Seneca,prov,5,Stewart 1889-1900,,"Fire tries gold, and difficulty tries the brave. Soften what is hard, smooth what is rough.",,adversity duty,Yes,,yes
+prov-5-p8,Seneca,Seneca,prov,5,Stewart 1889-1900,,Courage loves a lofty path. What was meant to scare me only encourages me.,,fear adversity,Yes,,yes
+const-3-p2,Seneca,Seneca,const,3,Stewart 1889-1900,,"Strength is not never being struck, but never being wounded. Be the cliff in the waves.",,control adversity,Yes,,yes
+const-10,Seneca,Seneca,const,10,Stewart 1889-1900,,"Most small slights come from misunderstanding. Know your own worth and let them pass, or smile.",,anger others,Yes,,yes
+const-13,Seneca,Seneca,const,13,Stewart 1889-1900,,What doctor is angry with a feverish patient? Meet unkind people as a doctor would: patiently.,,anger others,Yes,,yes
+const-16,Seneca,Seneca,const,16,Stewart 1889-1900,,"If a remark is deserved, it is a fair verdict. If not, the one who spoke unjustly should blush, not you.",,anger control,Yes,,yes
+const-17,Seneca,Seneca,const,17,Stewart 1889-1900,,No one is laughed at who begins by laughing at themselves. An insult works only if it stings.,,anger others,Yes,,yes
+const-19,Seneca,Seneca,const,19,Stewart 1889-1900,,Hold praise and blame from the crowd equally lightly: be neither hurt by one nor pleased by the other.,,others duty,Yes,,yes
+ira-2-24,Seneca,Seneca,ira,2.24,Stewart 1889-1900,,Suspicion never lacks grounds. Choose the kindly reading unless the facts leave you no choice.,,anger others,Yes,,yes
+ira-2-26,Seneca,Seneca,ira,2.26,Stewart 1889-1900,,It is pointless to be angry with things that neither deserve nor feel it. Often the maker did their best.,,anger control,Yes,,yes
+ira-3-10,Seneca,Seneca,ira,3.10,Stewart 1889-1900,,Know your own tender spot and guard it with special care. The signs of anger come before the storm.,,anger habit,Yes,,yes
+ira-3-34,Seneca,Seneca,ira,3.34,Stewart 1889-1900,,Most of what makes us angry is trivial. A narrow path causes quarrels; a wide road carries a crowd without jostling.,,anger simplicity,Yes,,yes
+ira-3-9,Seneca,Seneca,ira,3.9,Stewart 1889-1900,,"Weariness, hunger and thirst make us quarrelsome. Look after the basics, and keep your mind soothed.",,anger habit,Yes,,yes
+ira-2-34,Seneca,Seneca,ira,2.34,Stewart 1889-1900,,It takes two to quarrel. The better person is the one who first gives way; the winner is the real loser.,,anger others,Yes,,yes
+off-1-22,Cicero,Cicero,off,1.22,Miller 1913,,We are not born for ourselves alone. Use your skill and effort to bring people closer together.,,others duty,Yes,,yes
+off-1-52,Cicero,Cicero,off,1.52,Miller 1913,,"Share what costs you nothing: a light from your fire, honest advice for someone in doubt.",,others simplicity,Yes,,yes
+off-1-131,Cicero,Cicero,off,1.131,Miller 1913,,"Don't saunter, don't rush. Guard against wild excitement and gloom, and keep your mind steady.",,habit control,Yes,,yes
+off-1-134,Cicero,Cicero,off,1.134,Miller 1913,,"Let everyone have a turn in the conversation, and never run down people who aren't there.",,others habit,Yes,,yes
+off-1-137,Cicero,Cicero,off,1.137,Miller 1913,,"Correct mildly, show it is for their good, and hold your anger back, even when treated badly.",,anger others,Yes,,yes
+off-1-141,Cicero,Cicero,off,1.141,Miller 1913,,"Let impulse obey reason, and give each task the care it deserves, no more and no less.",,control habit,Yes,,yes
+off-1-111,Cicero,Cicero,off,1.111,Miller 1913,,Be consistent with your own character. Don't copy other people's traits and drop your own.,,habit simplicity,Yes,,yes
+off-1-117,Cicero,Cicero,off,1.117,Miller 1913,,"Decide who you wish to be. It is the hardest question there is, so ask it with care.",,duty habit,Yes,,yes
+off-1-69,Cicero,Cicero,off,1.69,Miller 1913,,"Free yourself from disturbing emotions, desire, fear and anger, and you gain calm and steadiness.",,control anger fear,Yes,,yes
+off-3-42,Cicero,Cicero,off,3.42,Miller 1913,,"Run your race with all your strength, but never trip a fellow runner.",,duty others,Yes,,yes
+off-2-68,Cicero,Cicero,off,2.68,Miller 1913,,"If you hurt someone by accident, apologize, and make up for it with kindness afterwards.",,others duty,Yes,,yes
+off-3-3,Cicero,Cicero,off,3.3,Miller 1913,,"Among troubles, choose the least, then draw out any good they hold. Don't let a forced pause find you idle.",,adversity time,Yes,,yes
+fin-3-7,Cato the Younger,Cato,fin,3.7,Rackham 1914,Cicero,"Cato read whenever he could, even while waiting for the senate to gather, without neglecting his duties.",,habit time,Yes,,yes
+fin-3-24,Cato the Younger,Cato,fin,3.24,Rackham 1914,Cicero,Life is like an actor's part: it has a fitting way to be played. The aim is in the doing itself.,,duty control,Yes,,yes
+fin-3-37,Cato the Younger,Cato,fin,3.37,Rackham 1914,Cicero,"We love learning for its own sake. Who takes no pleasure in wisdom, or in the brave deeds of the past?",,habit simplicity,Yes,,yes
+fin-3-46,Cato the Younger,Cato,fin,3.46,Rackham 1914,Cicero,What fits the moment is complete. Making it longer does not make it better.,,time simplicity,Yes,,yes
+fin-3-65,Cato the Younger,Cato,fin,3.65,Rackham 1914,Cicero,"We are born for company. Nature moves us to help as many people as we can, especially by sharing what we know.",,others duty,Yes,,yes
+fin-3-9,Cato the Younger,Cato,fin,3.9,Rackham 1914,Cicero,Cato did not disown his responsibility. He asked a friend to share it with him.,,duty others,Yes,,yes
+pcato-1-3,Cato the Younger,Cato,pcato,1.3,Perrin 1919,Plutarch,"Cato learned slowly, but what he learned with effort stayed with him for good.",,habit adversity,Yes,,yes
+pcato-13-3,Cato the Younger,Cato,pcato,13.3,Perrin 1919,Plutarch,"Cato was greatly disturbed by an embarrassing moment, but later laughed about it himself.",,adversity time,Yes,,yes
+pcato-21-5,Cato the Younger,Cato,pcato,21.5,Perrin 1919,Plutarch,"When Cicero mocked him in public, Cato smiled: ‘What a droll fellow our consul is!’",,anger others,Yes,,yes
+pcato-50-1,Cato the Younger,Cato,pcato,50.1,Perrin 1919,Plutarch,"After a setback, Cato practiced ball and carried on with his usual day.",,adversity habit,Yes,,yes
+pcato-6-4,Cato the Younger,Cato,pcato,6.4,Perrin 1919,Plutarch,"Cato lent his inheritance to friends in need, without charging interest.",,others simplicity,Yes,,yes
+pcato-9-4,Cato the Younger,Cato,pcato,9.4,Perrin 1919,Plutarch,"Cato shared the tasks he gave to others, and won his men's goodwill without trying.",,duty others,Yes,,yes
+pcato-46-5,Cato the Younger,Cato,pcato,46.5,Perrin 1919,Plutarch,"Keep play playful: simple gladness, not costly preparation or great effort over trifles.",,simplicity habit,Yes,,yes
+pcato-21-6,Cato the Younger,Cato,pcato,21.6,Perrin 1919,Plutarch,"Be firm when justice needs it, and kind to everyone afterwards.",,others anger,Yes,,yes
+dl-7-5,Zeno of Citium,Zeno,dl,7.5,Hicks 1925,Diogenes Laërtius,"Zeno, hearing his ship was lost, is said to have thanked Fortune for driving him to philosophy.",,adversity control,Yes,,yes
+dl-7-23,Zeno of Citium,Zeno,dl,7.23,Hicks 1925,Diogenes Laërtius,We have two ears and one mouth so that we may listen more and talk less.,,habit others,Yes,,yes
+dl-7-24,Zeno of Citium,Zeno,dl,7.24,Hicks 1925,Diogenes Laërtius,"Asked how he felt about insults, Zeno said: like an envoy sent away without an answer.",,anger control,Yes,,yes
+dl-7-26,Zeno of Citium,Zeno,dl,7.26,Hicks 1925,Diogenes Laërtius,"Well-being is attained little by little, and yet it is no little thing.",,habit simplicity,Yes,,yes
+dl-7-173,Cleanthes,Cleanthes,dl,7.173,Hicks 1925,Diogenes Laërtius,"Mocked in the theatre, Cleanthes stayed calm, and later accepted the poet's apology.",,anger others,Yes,,yes
+dl-7-170,Cleanthes,Cleanthes,dl,7.170,Hicks 1925,Diogenes Laërtius,"Called ‘the ass’ by classmates, Cleanthes said he alone was strong enough to carry Zeno’s load.",,adversity others,Yes,,yes
+hymn-3,Cleanthes,Cleanthes,hymn,3,Blakeney 1921,,"A nobler life comes through wise obedience to the divine law, with reason in harmony.",,control duty,Check,,yes
+hymn-5,Cleanthes,Cleanthes,hymn,5,Blakeney 1921,,"No greater reward than to honor the Universal Law, and to keep honoring it.",,habit simplicity,Check,,yes
+dl-7-25,Zeno of Citium,Zeno,dl,7.25,Hicks 1925,Diogenes Laërtius,"Free of conceit, Zeno kept going back to school, and paid double for a lesson he valued.",,habit others,Yes,,yes
+dl-7-22,Zeno of Citium,Zeno,dl,7.22,Hicks 1925,Diogenes Laërtius,Don't just taste what you hear like a well-cooked dish; put it to good use.,,habit duty,Yes,,yes
+dl-7-87,Zeno of Citium,Zeno,dl,7.87,Hicks 1925,Diogenes Laërtius,"Zeno first named the aim of life: to live in agreement with nature, which is a life of virtue.",,duty habit,Yes,,yes
+dl-7-19,Zeno of Citium,Zeno,dl,7.19,Hicks 1925,Diogenes Laërtius,Don't pick out someone's mistakes while passing over their good work without a thought.,,others habit,Yes,,yes
+dl-7-3,Zeno of Citium,Zeno,dl,7.3,Hicks 1925,Diogenes Laërtius,"Soup running down his legs, Zeno fled. His teacher called: ‘Nothing terrible has befallen you.’",,fear adversity,Yes,,yes
+dl-7-15,Zeno of Citium,Zeno,dl,7.15,Hicks 1925,Diogenes Laërtius,"Gifts never made Zeno conceited, nor poor-spirited, said King Antigonus.",,simplicity others,Yes,,yes
+dl-7-169,Cleanthes,Cleanthes,dl,7.169,Hicks 1925,Diogenes Laërtius,"‘Is drawing water all I do? Do I not dig and water too, for the love of philosophy?’ Cleanthes",,duty simplicity,Yes,,yes
+dl-7-171,Cleanthes,Cleanthes,dl,7.171,Hicks 1925,Diogenes Laërtius,"Called a coward, Cleanthes replied: ‘That is why I so seldom go wrong.’",,fear habit,Yes,,yes
+dl-7-172,Cleanthes,Cleanthes,dl,7.172,Hicks 1925,Diogenes Laërtius,"Cleanthes’ lesson for a child, quoting a play: ‘Silence, silence, light be thy step.’",,habit others,Yes,,yes
+dl-7-174,Cleanthes,Cleanthes,dl,7.174,Hicks 1925,Diogenes Laërtius,"Teased about his age, Cleanthes said he could still read and write, and was content.",,time simplicity,Yes,,yes
+hymn-1,Cleanthes,Cleanthes,hymn,1,Blakeney 1921,,"The world is steered in harmony with law, and we share in that order as its offspring.",,others simplicity,Check,,yes
+hymn-4,Cleanthes,Cleanthes,hymn,4,Blakeney 1921,,"Scatter ignorance from our minds, and grant us true knowledge.",,duty habit,Check,,yes
