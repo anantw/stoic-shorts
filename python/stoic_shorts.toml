@@ -17,7 +17,7 @@ crf = 18
 loudness_lufs = -14.0               # Instagram / YouTube / TikTok all normalise near -14
 
 [content]
-quotes = "quotes/quotes.csv"
+quotes = "../quotes/quotes.csv"
 field = "widget_excerpt"            # which card text becomes the on-screen quote
 uk_eu_safe_only = true              # skip cards whose translation is still in copyright in the UK/EU
 

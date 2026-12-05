@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeVirtus Stoic Shorts</title>
+<style>
+/*FONTS*/
+:root{--ink:#0c0d10;--panel:#15161a;--panel2:#1c1d22;--line:#2a2b31;--parch:#e9e4da;--dim:#9f9a8f;--bronze:#c08a4a;--hi:#e7b676;--bad:#e58b74}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--ink);color:var(--parch);font:15px/1.5 'Instrument Sans',system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:12px}
+.kick{font-family:'Cinzel',serif;letter-spacing:.3em;font-size:12px;color:var(--bronze)}
+h1{font:400 26px/1 'EB Garamond',serif;margin:0}
+h2{font:400 22px/1.2 'EB Garamond',serif;margin:0 0 4px}
+h2 b{font:500 12px 'Cinzel',serif;letter-spacing:.2em;color:var(--bronze);margin-right:10px;vertical-align:middle}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:22px;padding:22px;max-width:1380px;margin:0 auto;align-items:start}
+.left{display:flex;flex-direction:column;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.hint{color:var(--dim);font-size:13.5px;margin:0 0 12px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grid4{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+label{display:block;font-size:12.5px;color:var(--dim);margin:10px 0 4px}
+label.inl{display:inline-flex;gap:7px;align-items:center;margin:0;font-size:13.5px;color:var(--parch)}
+input[type=text],input[type=search],select,textarea{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:15px}
+input[type=color]{width:100%;height:40px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:3px}
+textarea{resize:vertical;line-height:1.45}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--bronze);outline-offset:1px}
+button{background:var(--panel2);border:1px solid #383940;border-radius:9px;padding:9px 14px;cursor:pointer;min-height:40px;white-space:nowrap}
+button:hover{border-color:#55565e}
+button.primary{background:linear-gradient(180deg,#cb9455,#9c6a33);border-color:#cb9455;color:#140e07;font-weight:600}
+button.sm{min-height:32px;padding:5px 10px;font-size:13px}
+button:disabled{opacity:.45;cursor:default}
+input[type=checkbox]{accent-color:var(--bronze);width:16px;height:16px}
+.list{max-height:min(62vh,640px);overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:12px}
+.item{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:10px 12px;border-top:1px solid var(--line);cursor:pointer}
+.item:first-child{border-top:0}
+.item:hover{background:#18191e}
+.item.on{background:#22201b;box-shadow:inset 3px 0 0 var(--bronze)}
+.item.off{opacity:.45}
+.item input{margin-top:3px}
+.qt{font:400 17px/1.35 'EB Garamond',serif}
+.meta{font-size:12px;color:var(--dim);margin-top:3px}
+.tag{color:var(--hi)}
+.status{font-size:13.5px;color:var(--hi);min-height:20px;margin-top:10px;overflow-wrap:anywhere}
+.status.bad{color:var(--bad)}
+.right{position:sticky;top:16px;display:flex;flex-direction:column;gap:14px}
+.stage{aspect-ratio:9/16;max-height:calc(100vh - 230px);margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.55);background:#000}
+.stage canvas{width:100%;height:100%;display:block}
+input[type=range]{width:100%;accent-color:var(--bronze)}
+.time{font-size:13px;color:var(--dim);margin-left:auto}
+.muted{color:var(--dim);font-size:13px}
+details{margin-top:12px}summary{cursor:pointer;color:var(--dim);font-size:13.5px}
+dialog{background:var(--panel);color:var(--parch);border:1px solid var(--line);border-radius:14px;padding:22px;width:min(640px,94vw);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+a{color:var(--hi)}
+@media(max-width:980px){.wrap{grid-template-columns:1fr}.right{position:static;order:-1}.stage{max-height:60vh}.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{padding:12px}.top{padding:12px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="kick">BEVIRTUS</span><h1>Stoic Shorts</h1></div>
+  <div class="row"><button id="bCsv">Load cards (CSV)</button><input type="file" id="fileCsv" accept=".csv,text/csv" hidden><button id="bSet">Settings</button></div>
+</header>
+<main class="wrap">
+  <section class="left">
+    <div class="card">
+      <h2><b>1</b>Cards</h2>
+      <p class="hint">Every approved card from the content sheet is built in. Pick one to preview it; tick cards to export many at once. To use a newer sheet, export the Cards tab as CSV and load it.</p>
+      <div class="grid4">
+        <input type="search" id="q" placeholder="Search text, id or philosopher" aria-label="Search">
+        <select id="fTheme" aria-label="Theme"></select>
+        <select id="fPhil" aria-label="Philosopher"></select>
+        <select id="fScene" aria-label="Scene"></select>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <label class="inl"><input type="checkbox" id="ukOnly"> UK/EU-safe translations only</label>
+        <span class="muted" id="count"></span>
+        <span style="margin-left:auto" class="row"><button class="sm" id="bAll">Select all shown</button><button class="sm" id="bNone">Select none</button></span>
+      </div>
+      <div class="list" id="list"></div>
+      <div class="status" id="stCsv"></div>
+    </div>
+    <div class="card">
+      <h2><b>2</b>This card</h2>
+      <p class="hint" id="eKick"></p>
+      <label for="eText">Text on screen. Put a <b>|</b> where the second beat should start (it appears when the scene's change lands).</label>
+      <textarea id="eText" rows="3"></textarea>
+      <div class="muted" id="eTurn" style="margin-top:6px"></div>
+      <label for="eScene">Scene</label>
+      <select id="eScene"></select>
+      <div class="row" style="margin-top:12px"><label class="inl"><input type="checkbox" id="eSkip"> Skip this card</label><button class="sm" id="bReset" style="margin-left:auto">Back to the sheet's text</button></div>
+      <label for="caption">Caption for the post</label>
+      <textarea id="caption" rows="6" readonly></textarea>
+      <div class="row" style="margin-top:8px"><button class="sm" id="bCopy">Copy caption</button></div>
+    </div>
+    <div class="card">
+      <h2><b>3</b>Export many</h2>
+      <p class="hint">Each video is 1080 × 1920, 30 fps, H.264 with AAC sound, at the loudness Reels, Shorts and TikTok expect. Every video comes with its cover frame (.jpg), its caption (.txt) and a line in manifest.csv. Keep this tab open while it works; about 5–15 seconds a video on a recent Mac.</p>
+      <div class="row">
+        <label class="inl"><input type="checkbox" id="toFolder"> Save straight into a folder</label>
+        <label class="inl"><input type="checkbox" id="redo"> Redo videos already in the folder</label>
+      </div>
+      <p class="muted" id="folderNote" style="margin:8px 0 0">Choose the same folder again to carry on where you stopped: finished videos are skipped.</p>
+      <div class="row" style="margin-top:12px"><button class="primary" id="bBatch" disabled>Export selected</button><button id="bCancel" hidden>Stop</button></div>
+      <div class="status" id="stBatch"></div>
+    </div>
+  </section>
+  <aside class="right">
+    <div class="stage"><canvas id="out" width="1080" height="1920"></canvas></div>
+    <div class="row"><button id="bPlay">Play</button><span class="time" id="time"></span></div>
+    <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Position">
+    <div class="row"><button class="primary" id="bOne">Export this video</button><button id="bCover" disabled>Save its cover</button></div>
+    <div class="status" id="stOne"></div>
+  </aside>
+</main>
+<dialog id="dlgSet">
+  <h2>Settings</h2>
+  <p class="hint">Saved in this browser.</p>
+  <div class="grid3">
+    <div><label for="s_brand">End-card name</label><input type="text" id="s_brand"></div>
+    <div style="grid-column:span 2"><label for="s_tagline">End-card line</label><input type="text" id="s_tagline"></div>
+  </div>
+  <div class="row" style="margin-top:10px"><label class="inl"><input type="checkbox" id="s_endCard"> Show the end card</label></div>
+  <div class="grid3">
+    <div><label for="s_navy">Background</label><input type="color" id="s_navy"></div>
+    <div><label for="s_cream">Text</label><input type="color" id="s_cream"></div>
+    <div><label for="s_accent">Accent</label><input type="color" id="s_accent"></div>
+  </div>
+  <label for="s_cta">Caption call to action</label><input type="text" id="s_cta">
+  <label for="s_tags">Hashtags on every caption (philosopher and theme tags are added)</label><input type="text" id="s_tags">
+  <details><summary>Cards</summary><p class="muted">Cards loaded from a CSV stay in this browser until you go back to the built-in set.</p><button class="sm" id="bBuiltin">Use the built-in cards</button></details>
+  <div class="row" style="margin-top:18px;justify-content:flex-end"><button id="bDefaults">Restore defaults</button><button onclick="document.getElementById('dlgSet').close()">Cancel</button><button class="primary" id="bSaveSet">Save</button></div>
+</dialog>
+<script>/*MUXER*/</script>
+<script>/*FFLATE*/</script>
+<script>
+const BUILTIN_CARDS = /*CARDS*/;
+/*APP*/
+</script>
+</body>
+</html>

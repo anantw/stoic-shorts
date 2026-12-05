@@ -1,5 +1,9 @@
 out/
+python/out/
+python/new/
 __pycache__/
 *.egg-info/
 .venv/
 *.tmp.mp4
+src/node_modules/
+src/package-lock.json

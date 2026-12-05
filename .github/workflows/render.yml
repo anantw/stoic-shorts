@@ -1,4 +1,4 @@
-name: Render videos
+name: Render videos (Python, headless)
 
 # Runs on its own when quotes or settings change (up to 40 new or changed videos per push),
 # or by hand from the Actions tab: "Run workflow", max_new 0 = render every remaining card.
@@ -24,7 +24,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["quotes/**", "stoic_shorts.toml"]
+    paths: ["quotes/**", "python/stoic_shorts.toml"]
   # Uncomment for a daily drip of new videos (05:47 IST):
   # schedule:
   #   - cron: "17 0 * * *"
@@ -63,19 +63,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -e .
+          pip install -e python
       # Finished videos from earlier runs, so only new or changed cards are rendered.
       - name: Restore finished videos
         uses: actions/cache/restore@v4
         with:
-          path: out
+          path: python/out
           key: videos-${{ needs.plan.outputs.count }}-${{ matrix.shard }}-${{ github.run_id }}
           restore-keys: videos-${{ needs.plan.outputs.count }}-${{ matrix.shard }}-
       - name: Render
+        working-directory: python
         run: |
           N="${{ needs.plan.outputs.count }}"
           MAX="${{ github.event.inputs.max_new || '40' }}"
@@ -88,13 +88,13 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: out
+          path: python/out
           key: videos-${{ needs.plan.outputs.count }}-${{ matrix.shard }}-${{ github.run_id }}
       - name: Upload this run's new videos
         uses: actions/upload-artifact@v4
         with:
           name: new-${{ matrix.shard }}
-          path: new
+          path: python/new
           if-no-files-found: ignore
           retention-days: 14
 
